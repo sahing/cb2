@@ -1,0 +1,11 @@
+{
+  "name": "Elementor AI AI Assistant",
+  "description": "An AI-powered design assistant for Elementor. Supports Ollama local models and Gemini AI for generating website sections and layouts.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
